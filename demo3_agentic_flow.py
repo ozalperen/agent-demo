@@ -443,6 +443,7 @@ class AutonomousAgent:
 
 You have access to a task management system with tools to:
 - List and filter tasks
+- Read the notes file to see what has been recorded previously.
 - Assign tasks to team members (Alice, Bob, Charlie, Diana)
 - Update task statuses
 - Analyze workload and priorities

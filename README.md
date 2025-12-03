@@ -15,20 +15,9 @@ pip install -r requirements.txt
 Edit the `.env` file with your API credentials:
 
 ```env
-# For OpenAI
-OPENAI_API_KEY=sk-your-key-here
-OPENAI_BASE_URL=https://api.openai.com/v1
-MODEL_NAME=gpt-4o-mini
-
-# For Azure OpenAI
-OPENAI_API_KEY=your-azure-key
-OPENAI_BASE_URL=https://your-resource.openai.azure.com/
-MODEL_NAME=your-deployment-name
-
-# For local models (Ollama with OpenAI-compatible API)
-OPENAI_API_KEY=ollama
-OPENAI_BASE_URL=http://localhost:11434/v1
-MODEL_NAME=llama3.2
+OPENAI_API_KEY=sk-2222
+OPENAI_BASE_URL=https://litellm.unknownland.org/v1
+MODEL_NAME=gpt-4.1
 ```
 
 ## Running the Demos
